@@ -1,0 +1,131 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "greedy",
+    "name": "Greedy",
+    "tagId": "17"
+  },
+  "updatedAt": "2026-11-26T12:10:01.550Z",
+  "problems": [
+    {
+      "frontendId": "11",
+      "title": "Container With Most Water",
+      "slug": "container-with-most-water",
+      "problemName": "0011-container-with-most-water",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/container-with-most-water/",
+      "folderPath": "0011-container-with-most-water/",
+      "readmePath": "0011-container-with-most-water/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0011-container-with-most-water.cpp",
+          "path": "0011-container-with-most-water/0011-container-with-most-water.cpp",
+          "sha": "75690c5a1d6ba900be323541f06cdbe7a74b51fe",
+          "lastSyncedAt": "2026-11-26T12:10:01.550Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "409",
+      "title": "Longest Palindrome",
+      "slug": "longest-palindrome",
+      "problemName": "0409-longest-palindrome",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-palindrome/",
+      "folderPath": "0409-longest-palindrome/",
+      "readmePath": "0409-longest-palindrome/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0409-longest-palindrome.cpp",
+          "path": "0409-longest-palindrome/0409-longest-palindrome.cpp",
+          "sha": "8f5e451c45aca6e4a66e01343dee7e8a4b186326",
+          "lastSyncedAt": "2026-11-26T12:03:34.214Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "605",
+      "title": "Can Place Flowers",
+      "slug": "can-place-flowers",
+      "problemName": "0605-can-place-flowers",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/can-place-flowers/",
+      "folderPath": "0605-can-place-flowers/",
+      "readmePath": "0605-can-place-flowers/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0605-can-place-flowers.cpp",
+          "path": "0605-can-place-flowers/0605-can-place-flowers.cpp",
+          "sha": "bd6cc1d696cab21c74a18d50a69c55cb91a69d0e",
+          "lastSyncedAt": "2026-11-26T12:04:16.120Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "611",
+      "title": "Valid Triangle Number",
+      "slug": "valid-triangle-number",
+      "problemName": "0611-valid-triangle-number",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/valid-triangle-number/",
+      "folderPath": "0611-valid-triangle-number/",
+      "readmePath": "0611-valid-triangle-number/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0611-valid-triangle-number.cpp",
+          "path": "0611-valid-triangle-number/0611-valid-triangle-number.cpp",
+          "sha": "a6974bf2343a28f59424787686c005ea92143343",
+          "lastSyncedAt": "2026-11-26T12:08:39.157Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1561",
+      "title": "Maximum Number of Coins You Can Get",
+      "slug": "maximum-number-of-coins-you-can-get",
+      "problemName": "1561-maximum-number-of-coins-you-can-get",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-number-of-coins-you-can-get/",
+      "folderPath": "1561-maximum-number-of-coins-you-can-get/",
+      "readmePath": "1561-maximum-number-of-coins-you-can-get/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1561-maximum-number-of-coins-you-can-get.cpp",
+          "path": "1561-maximum-number-of-coins-you-can-get/1561-maximum-number-of-coins-you-can-get.cpp",
+          "sha": "396e7221237d9f9822d664ebc21ae92483847413",
+          "lastSyncedAt": "2026-11-26T12:07:09.918Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1877",
+      "title": "Minimize Maximum Pair Sum in Array",
+      "slug": "minimize-maximum-pair-sum-in-array",
+      "problemName": "1877-minimize-maximum-pair-sum-in-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimize-maximum-pair-sum-in-array/",
+      "folderPath": "1877-minimize-maximum-pair-sum-in-array/",
+      "readmePath": "1877-minimize-maximum-pair-sum-in-array/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1877-minimize-maximum-pair-sum-in-array.cpp",
+          "path": "1877-minimize-maximum-pair-sum-in-array/1877-minimize-maximum-pair-sum-in-array.cpp",
+          "sha": "3c367e157fab1fe2460195537c0f8cd47530c29e",
+          "lastSyncedAt": "2026-11-26T12:08:31.728Z"
+        }
+      ]
+    }
+  ]
+}

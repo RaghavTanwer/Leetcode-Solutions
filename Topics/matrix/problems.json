@@ -1,0 +1,111 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "matrix",
+    "name": "Matrix",
+    "tagId": "61053"
+  },
+  "updatedAt": "2026-11-26T12:09:43.144Z",
+  "problems": [
+    {
+      "frontendId": "73",
+      "title": "Set Matrix Zeroes",
+      "slug": "set-matrix-zeroes",
+      "problemName": "0073-set-matrix-zeroes",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/set-matrix-zeroes/",
+      "folderPath": "0073-set-matrix-zeroes/",
+      "readmePath": "0073-set-matrix-zeroes/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0073-set-matrix-zeroes.cpp",
+          "path": "0073-set-matrix-zeroes/0073-set-matrix-zeroes.cpp",
+          "sha": "c4bb8bd29ebc70b36c685ff76476ed07978e6849",
+          "lastSyncedAt": "2026-11-26T12:09:43.144Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "200",
+      "title": "Number of Islands",
+      "slug": "number-of-islands",
+      "problemName": "0200-number-of-islands",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-islands/",
+      "folderPath": "0200-number-of-islands/",
+      "readmePath": "0200-number-of-islands/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0200-number-of-islands.cpp",
+          "path": "0200-number-of-islands/0200-number-of-islands.cpp",
+          "sha": "9cc52aa2f92b1ec51cd7071f263f6c1b13cf3ab7",
+          "lastSyncedAt": "2026-11-26T12:07:27.069Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1476",
+      "title": "Subrectangle Queries",
+      "slug": "subrectangle-queries",
+      "problemName": "1476-subrectangle-queries",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/subrectangle-queries/",
+      "folderPath": "1476-subrectangle-queries/",
+      "readmePath": "1476-subrectangle-queries/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1476-subrectangle-queries.cpp",
+          "path": "1476-subrectangle-queries/1476-subrectangle-queries.cpp",
+          "sha": "6886a96891ee918b6aa433ed45a05895b958d0fd",
+          "lastSyncedAt": "2026-11-26T12:04:32.427Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1572",
+      "title": "Matrix Diagonal Sum",
+      "slug": "matrix-diagonal-sum",
+      "problemName": "1572-matrix-diagonal-sum",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/matrix-diagonal-sum/",
+      "folderPath": "1572-matrix-diagonal-sum/",
+      "readmePath": "1572-matrix-diagonal-sum/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1572-matrix-diagonal-sum.cpp",
+          "path": "1572-matrix-diagonal-sum/1572-matrix-diagonal-sum.cpp",
+          "sha": "42a2efac9bcf6cf6a89382bf8fa76fb5b1e6b983",
+          "lastSyncedAt": "2026-11-26T12:04:27.411Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1672",
+      "title": "Richest Customer Wealth",
+      "slug": "richest-customer-wealth",
+      "problemName": "1672-richest-customer-wealth",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/richest-customer-wealth/",
+      "folderPath": "1672-richest-customer-wealth/",
+      "readmePath": "1672-richest-customer-wealth/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1672-richest-customer-wealth.cpp",
+          "path": "1672-richest-customer-wealth/1672-richest-customer-wealth.cpp",
+          "sha": "abc796168b3464e8f18ccf36eff0522c5097dc73",
+          "lastSyncedAt": "2026-11-26T12:05:00.669Z"
+        }
+      ]
+    }
+  ]
+}

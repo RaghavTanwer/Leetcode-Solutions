@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "game-theory",
+    "name": "Game Theory",
+    "tagId": "61073"
+  },
+  "updatedAt": "2026-11-26T12:07:09.918Z",
+  "problems": [
+    {
+      "frontendId": "1561",
+      "title": "Maximum Number of Coins You Can Get",
+      "slug": "maximum-number-of-coins-you-can-get",
+      "problemName": "1561-maximum-number-of-coins-you-can-get",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-number-of-coins-you-can-get/",
+      "folderPath": "1561-maximum-number-of-coins-you-can-get/",
+      "readmePath": "1561-maximum-number-of-coins-you-can-get/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1561-maximum-number-of-coins-you-can-get.cpp",
+          "path": "1561-maximum-number-of-coins-you-can-get/1561-maximum-number-of-coins-you-can-get.cpp",
+          "sha": "396e7221237d9f9822d664ebc21ae92483847413",
+          "lastSyncedAt": "2026-11-26T12:07:09.918Z"
+        }
+      ]
+    }
+  ]
+}

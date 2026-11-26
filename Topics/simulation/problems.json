@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "simulation",
+    "name": "Simulation",
+    "tagId": "61055"
+  },
+  "updatedAt": "2026-11-26T12:07:06.155Z",
+  "problems": [
+    {
+      "frontendId": "1920",
+      "title": "Build Array from Permutation",
+      "slug": "build-array-from-permutation",
+      "problemName": "1920-build-array-from-permutation",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/build-array-from-permutation/",
+      "folderPath": "1920-build-array-from-permutation/",
+      "readmePath": "1920-build-array-from-permutation/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1920-build-array-from-permutation.cpp",
+          "path": "1920-build-array-from-permutation/1920-build-array-from-permutation.cpp",
+          "sha": "5962c0dd567f12a405035bb1ad31cd454097fed1",
+          "lastSyncedAt": "2026-11-26T12:04:44.025Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2553",
+      "title": "Separate the Digits in an Array",
+      "slug": "separate-the-digits-in-an-array",
+      "problemName": "2553-separate-the-digits-in-an-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/separate-the-digits-in-an-array/",
+      "folderPath": "2553-separate-the-digits-in-an-array/",
+      "readmePath": "2553-separate-the-digits-in-an-array/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2553-separate-the-digits-in-an-array.cpp",
+          "path": "2553-separate-the-digits-in-an-array/2553-separate-the-digits-in-an-array.cpp",
+          "sha": "a9eccf7eb3835ba0fbc2590a0c439d9d40a9ad9d",
+          "lastSyncedAt": "2026-11-26T12:07:06.155Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3248",
+      "title": "Snake in Matrix",
+      "slug": "snake-in-matrix",
+      "problemName": "3248-snake-in-matrix",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/snake-in-matrix/",
+      "folderPath": "3248-snake-in-matrix/",
+      "readmePath": "3248-snake-in-matrix/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3248-snake-in-matrix.cpp",
+          "path": "3248-snake-in-matrix/3248-snake-in-matrix.cpp",
+          "sha": "e36b7323a0e7bb0b9b5c6e95a905247f9d339b11",
+          "lastSyncedAt": "2026-11-26T12:06:59.900Z"
+        }
+      ]
+    }
+  ]
+}
